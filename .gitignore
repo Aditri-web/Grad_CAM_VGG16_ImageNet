@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data cache (re-downloaded automatically if needed)
+data/
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

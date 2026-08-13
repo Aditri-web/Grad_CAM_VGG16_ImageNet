@@ -1,0 +1,14 @@
+{
+  "dataset": "ILSVRC Validation Samples",
+  "model": "VGG-16 (PyTorch ImageNet-1K V1)",
+  "num_samples": 12,
+  "top1_classification_acc": 50.0,
+  "top5_classification_acc": 91.66666666666666,
+  "gradcam_top1_loc_err": 75.0,
+  "gradcam_top5_loc_err": 50.0,
+  "pointing_game_accuracy_gradcam": 50.0,
+  "pointing_game_accuracy_backprop": 83.33333333333334,
+  "pointing_game_accuracy_guided_backprop": 83.33333333333334,
+  "average_drop_in_confidence_gradcam": 49.67139362220602,
+  "increase_in_confidence_gradcam": 0.0
+}
